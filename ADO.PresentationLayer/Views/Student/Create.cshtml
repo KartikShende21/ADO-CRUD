@@ -1,0 +1,89 @@
+﻿@using ADO.Models.Models
+@model ADO.Models.Models.StudentViewModel
+
+@{
+    bool isUpdate = ViewBag.IsUpdate != null && (bool)ViewBag.IsUpdate;
+}
+
+<div class="container">
+    <h1 class="text-center">Create</h1>
+
+    <div class="box">
+        <h2 class="text-center">Student Registration Form</h2>
+
+        <form asp-action="@(isUpdate ? "Update" : "Create")" method="post" class="row justify-content-center">
+            <input type="hidden" asp-for="studentDTO.Id" />
+
+            <div class="col-md-3 mb-3">
+                <label>Name:</label>
+                <input asp-for="studentDTO.Name" class="form-control form-control-sm" />
+            </div>
+            <br />
+            <div class="col-md-3 mb-3">
+                <label>Address:</label>
+                <input asp-for="studentDTO.Address" class="form-control form-control-sm" />
+            </div>
+            <br />
+            <div class="col-md-3 mb-3">
+                <label>Subject:</label>
+                <select asp-for="studentDTO.Subject" class="form-control form-control-sm">
+                    <option value="">-- Select Subject --</option>
+                    <option value="Math">Math</option>
+                    <option value="Science">Science</option>
+                    <option value="History">History</option>
+                </select>
+            </div>
+            <br />
+            <div class="col-md-3 mb-3">
+                <label>Gender:</label>
+                <div>
+                    <label><input type="radio" asp-for="studentDTO.Gender" value="Male" /> Male</label>
+                    <label><input type="radio" asp-for="studentDTO.Gender" value="Female" /> Female</label>
+                </div>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <button type="submit" class="btn btn-primary w-100">@(isUpdate ? "Update" : "Submit")</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="box1">
+    <h3>Student List</h3>
+    <table id="studentTable">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Address</th>
+                <th>Subject</th>
+                <th>Gender</th>
+                <th>Action</th>
+            </tr>
+
+            @foreach (var stud in Model.StudentsList)
+            {
+                <tr>
+                    <td>@stud.Id</td>
+                    <td>@stud.Name</td>
+                    <td>@stud.Address</td>
+                    <td>@stud.Subject</td>
+                    <td>@stud.Gender</td>
+                    <td>
+                        <a href="/Student/Edit/@stud.Id" class="btn btn-primary">Update</a>
+                        <a href="/Student/Delete/@stud.Id" class="btn btn-danger" onclick="return confirm('Are you sure?')">Delete</a>
+                    </td>
+                </tr>
+
+            }
+
+
+
+        </thead>
+
+    </table>
+</div>
+
+
+

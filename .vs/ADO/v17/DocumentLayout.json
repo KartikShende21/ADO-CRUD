@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7730FE-7B00-4F6C-9BD5-00A946EE7650}|ADO.API\\ADO.API.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7730FE-7B00-4F6C-9BD5-00A946EE7650}|ADO.API\\ADO.API.csproj|solutionrelative:ado.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7730FE-7B00-4F6C-9BD5-00A946EE7650}|ADO.API\\ADO.API.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7730FE-7B00-4F6C-9BD5-00A946EE7650}|ADO.API\\ADO.API.csproj|solutionrelative:ado.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.presentationlayer\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|solutionrelative:ado.presentationlayer\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.presentationlayer\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|solutionrelative:ado.presentationlayer\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297BEC5A-DFD1-4772-BBC6-55685A98540A}|ADO.Dataacceslayear\\ADO.Dataacceslayear.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.dataacceslayear\\ado.dataacceslayear.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{297BEC5A-DFD1-4772-BBC6-55685A98540A}|ADO.Dataacceslayear\\ADO.Dataacceslayear.csproj|solutionrelative:ado.dataacceslayear\\ado.dataacceslayear.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297BEC5A-DFD1-4772-BBC6-55685A98540A}|ADO.Dataacceslayear\\ADO.Dataacceslayear.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.dataacceslayear\\service\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{297BEC5A-DFD1-4772-BBC6-55685A98540A}|ADO.Dataacceslayear\\ADO.Dataacceslayear.csproj|solutionrelative:ado.dataacceslayear\\service\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|solutionrelative:ado.presentationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D046AAAC-2454-4280-8359-E9ED60E24C54}|ADO.Models\\ADO.Models.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.models\\models\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D046AAAC-2454-4280-8359-E9ED60E24C54}|ADO.Models\\ADO.Models.csproj|solutionrelative:ado.models\\models\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D27AAA24-8ECF-425C-9988-986C78DF6BED}|ADO.BussenessLayer\\ADO.BussenessLayer.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.bussenesslayer\\interface\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D27AAA24-8ECF-425C-9988-986C78DF6BED}|ADO.BussenessLayer\\ADO.BussenessLayer.csproj|solutionrelative:ado.bussenesslayer\\interface\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.presentationlayer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|solutionrelative:ado.presentationlayer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.presentationlayer\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|solutionrelative:ado.presentationlayer\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|c:\\users\\pooja\\desktop\\dotnetproject\\ado\\ado.presentationlayer\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E7577E1-4A99-40A3-96C5-44918C7C96E3}|ADO.PresentationLayer\\ADO.PresentationLayer.csproj|solutionrelative:ado.presentationlayer\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.API\\Program.cs",
+              "RelativeDocumentMoniker": "ADO.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.API\\Program.cs",
+              "RelativeToolTip": "ADO.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T14:28:10.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.API\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "ADO.API\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.API\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "ADO.API\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T14:26:59.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ADO.PresentationLayer\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ADO.PresentationLayer\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-28T14:24:02.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "ADO.PresentationLayer\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "ADO.PresentationLayer\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T14:23:33.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ADO.Dataacceslayear",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.Dataacceslayear\\ADO.Dataacceslayear.csproj",
+              "RelativeDocumentMoniker": "ADO.Dataacceslayear\\ADO.Dataacceslayear.csproj",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.Dataacceslayear\\ADO.Dataacceslayear.csproj",
+              "RelativeToolTip": "ADO.Dataacceslayear\\ADO.Dataacceslayear.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-28T14:21:34.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Program.cs",
+              "RelativeDocumentMoniker": "ADO.PresentationLayer\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Program.cs",
+              "RelativeToolTip": "ADO.PresentationLayer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T14:07:21.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.Dataacceslayear\\Service\\StudentService.cs",
+              "RelativeDocumentMoniker": "ADO.Dataacceslayear\\Service\\StudentService.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.Dataacceslayear\\Service\\StudentService.cs",
+              "RelativeToolTip": "ADO.Dataacceslayear\\Service\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:52:45.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.BussenessLayer\\Interface\\IStudentService.cs",
+              "RelativeDocumentMoniker": "ADO.BussenessLayer\\Interface\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.BussenessLayer\\Interface\\IStudentService.cs",
+              "RelativeToolTip": "ADO.BussenessLayer\\Interface\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:52:02.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.Models\\Models\\StudentDTO.cs",
+              "RelativeDocumentMoniker": "ADO.Models\\Models\\StudentDTO.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.Models\\Models\\StudentDTO.cs",
+              "RelativeToolTip": "ADO.Models\\Models\\StudentDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:43:08.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ADO.PresentationLayer\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ADO.PresentationLayer\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T08:21:43.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ADO.PresentationLayer\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ADO.PresentationLayer\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T08:21:30.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ADO.PresentationLayer\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\dotnetproject\\ADO\\ADO.PresentationLayer\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ADO.PresentationLayer\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2116-06-27T08:21:25.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

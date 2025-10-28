@@ -1,0 +1,15 @@
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\bin\Debug\net9.0\ADO.BussenessLayer.deps.json
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\bin\Debug\net9.0\ADO.BussenessLayer.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\bin\Debug\net9.0\ADO.BussenessLayer.pdb
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\bin\Debug\net9.0\ADO.Models.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\bin\Debug\net9.0\ADO.Models.pdb
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\ADO.BussenessLayer.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\ADO.BussenessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\ADO.BussenessLayer.AssemblyInfoInputs.cache
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\ADO.BussenessLayer.AssemblyInfo.cs
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\ADO.BussenessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\ADO.Buss.88AEDE5B.Up2Date
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\ADO.BussenessLayer.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\refint\ADO.BussenessLayer.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\ADO.BussenessLayer.pdb
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.BussenessLayer\obj\Debug\net9.0\ref\ADO.BussenessLayer.dll

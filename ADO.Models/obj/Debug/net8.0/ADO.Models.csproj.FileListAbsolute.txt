@@ -1,0 +1,11 @@
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\bin\Debug\net8.0\ADO.Models.deps.json
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\bin\Debug\net8.0\ADO.Models.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\bin\Debug\net8.0\ADO.Models.pdb
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\obj\Debug\net8.0\ADO.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\obj\Debug\net8.0\ADO.Models.AssemblyInfoInputs.cache
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\obj\Debug\net8.0\ADO.Models.AssemblyInfo.cs
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\obj\Debug\net8.0\ADO.Models.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\obj\Debug\net8.0\ADO.Models.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\obj\Debug\net8.0\refint\ADO.Models.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\obj\Debug\net8.0\ADO.Models.pdb
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Models\obj\Debug\net8.0\ref\ADO.Models.dll

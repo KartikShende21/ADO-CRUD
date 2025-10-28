@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ADO.BussenessLayer\ADO.BussenessLayer.csproj" />
+    <ProjectReference Include="..\ADO.Dataacceslayear\ADO.Dataacceslayear.csproj" />
+    <ProjectReference Include="..\ADO.Models\ADO.Models.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,17 @@
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\bin\Debug\net9.0\ADO.Dataacceslayear.deps.json
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\bin\Debug\net9.0\ADO.Dataacceslayear.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\bin\Debug\net9.0\ADO.Dataacceslayear.pdb
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\bin\Debug\net9.0\ADO.BussenessLayer.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\bin\Debug\net9.0\ADO.Models.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\bin\Debug\net9.0\ADO.BussenessLayer.pdb
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\bin\Debug\net9.0\ADO.Models.pdb
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\ADO.Dataacceslayear.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\ADO.Dataacceslayear.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\ADO.Dataacceslayear.AssemblyInfoInputs.cache
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\ADO.Dataacceslayear.AssemblyInfo.cs
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\ADO.Dataacceslayear.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\ADO.Data.F268B279.Up2Date
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\ADO.Dataacceslayear.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\refint\ADO.Dataacceslayear.dll
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\ADO.Dataacceslayear.pdb
+C:\Users\Pooja\Desktop\dotnetproject\ADO\ADO.Dataacceslayear\obj\Debug\net9.0\ref\ADO.Dataacceslayear.dll
